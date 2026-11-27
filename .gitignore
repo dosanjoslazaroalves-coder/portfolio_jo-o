@@ -1,0 +1,18 @@
+# Arquivos de referência e temporários fora do build estático
+*.zip
+WhatsApp Image *.jpeg
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+*.pem
+*.key
+
+# Dependências e artefatos de IDE/editores
+node_modules/
+.vscode/
+.idea/
+*.log
